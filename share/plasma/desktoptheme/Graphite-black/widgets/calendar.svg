@@ -1,0 +1,51 @@
+<svg width="30" height="30" version="1.1" viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
+        color:#ffffff;
+        stop-color:#ffffff;
+      }
+      .ColorScheme-Background {
+        color:#0f0f0f;
+        stop-color:#0f0f0f;
+      }
+      .ColorScheme-Highlight {
+        color:#2e2e2e;
+        stop-color:#2e2e2e;
+      }
+      .ColorScheme-ViewText {
+        color:#ffffff;
+        stop-color:#ffffff;
+      }
+      .ColorScheme-ViewBackground {
+        color:#0f0f0f;
+        stop-color:#0f0f0f;
+      }
+      .ColorScheme-ViewHover {
+        color:#e0e0e0;
+        stop-color:#e0e0e0;
+      }
+      .ColorScheme-ViewFocus{
+        color:#cccccc;
+        stop-color:#cccccc;
+      }
+      .ColorScheme-ButtonText {
+        color:#ffffff;
+        stop-color:#ffffff;
+      }
+      .ColorScheme-ButtonBackground {
+        color:#191919;
+        stop-color:#191919;
+      }
+      .ColorScheme-ButtonHover {
+        color:#e0e0e0;
+        stop-color:#e0e0e0;
+      }
+      .ColorScheme-ButtonFocus{
+        color:#cccccc;
+        stop-color:#cccccc;
+      }</style>
+ </defs>
+ <g transform="translate(0 -904.36)">
+  <path id="event" class="ColorScheme-Highlight" d="m30 918.36-16 16h16z" fill="currentColor"/>
+ </g>
+</svg>

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Graphite Blackness
+Comment=Graphite dark GTK theme by Vince Liuice, Blackness variant
+
+[X-GNOME-Metatheme]
+GtkTheme=Graphite-Blackness
