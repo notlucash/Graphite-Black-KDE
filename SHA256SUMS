@@ -291,9 +291,9 @@ e23d3d6d2585b0ccea9f217eef8a97cbfd7ff6d03bde4b0b77ca080d95daddeb  share/themes/G
 4209a7b2621db3d50c68f706e6b783d0884f521d52987612dfa3f8a75100c3c4  share/themes/Graphite-Blackness/gtk-2.0/assets/treeview-rtl-button-active.png
 b24ead55f89a66c99c6e34dbf8ae44768f8cdca1f45190253e64648dd7dbd2ab  share/themes/Graphite-Blackness/gtk-2.0/assets/treeview-rtl-button-hover.png
 3abb2092630f08eec21242414bf0abbc483c5d60f07149bdbd4398c54df6352c  share/themes/Graphite-Blackness/gtk-2.0/assets/treeview-rtl-button.png
-b3135b75a5e0250fc8fb45875f38c4506bee136305d313097d7fdb90ac5c5409  share/themes/Graphite-Blackness/gtk-2.0/gtkrc
+c1a594b75d1e8306c4c1ce91574df564e090beba8101c3052b2e8d76773c5ab9  share/themes/Graphite-Blackness/gtk-2.0/gtkrc
 adf63e6008b22b0a52f512d7bffe28e3a4cbb5abf7cfb80cb370c898d089050a  share/themes/Graphite-Blackness/gtk-2.0/hacks.rc
-0805d4b46c297eace0073726a5dfa5150e7eb66e8ff005fd15b080f065ca8c64  share/themes/Graphite-Blackness/gtk-2.0/main.rc
+e0bcde7d5cc1b2ead2437f53106f04479e9972f34dafd1eff10866e5ad3b9351  share/themes/Graphite-Blackness/gtk-2.0/main.rc
 6c39cfd1f0ef9e2087146ecf81ef69d51eee5ded6c448a79aa36ec30a770ce2d  share/themes/Graphite-Blackness/gtk-3.0/assets/scalable/checkbox-checked-symbolic.svg
 6029874adccddbb6e9fe709f629c80e099235254d44536307de4522708163e8a  share/themes/Graphite-Blackness/gtk-3.0/assets/scalable/checkbox-mixed-symbolic.svg
 21b0bfe9b1558d889b311ac1063aa6feaee27a8231043cfa7009920e540c6ec6  share/themes/Graphite-Blackness/gtk-3.0/assets/scalable/checkbox-unchecked-symbolic.svg
@@ -327,8 +327,8 @@ d2ae18f6bacb139cf54d86cce78484c63ea191e5873bedace0615e83b3eba456  share/themes/G
 4c809fe6222dfb77ab0d6c9a81acfbc8a49897f8582fe7eeede8aca7fa00ae24  share/themes/Graphite-Blackness/gtk-3.0/assets/selectionmode-checkbox-checked-dark@2.png
 6a4a622a390dab24e6b49b8a67553487fdee94383d4242d00f0b2fef2186d6de  share/themes/Graphite-Blackness/gtk-3.0/assets/selectionmode-checkbox-unchecked-dark.png
 872557e6df5d071864a346083f5b9a5d8e4e37f80a8e7b06d32c39879e775147  share/themes/Graphite-Blackness/gtk-3.0/assets/selectionmode-checkbox-unchecked-dark@2.png
-3f64bcf2c6a1a03e4621af441f63146d9515bd627b0fe7b36fd237a477ba207b  share/themes/Graphite-Blackness/gtk-3.0/gtk-dark.css
-3f64bcf2c6a1a03e4621af441f63146d9515bd627b0fe7b36fd237a477ba207b  share/themes/Graphite-Blackness/gtk-3.0/gtk.css
+942c95c23239c7cc66c60098e4657faf417fc92b711cf517ff0313d40a23c3af  share/themes/Graphite-Blackness/gtk-3.0/gtk-dark.css
+942c95c23239c7cc66c60098e4657faf417fc92b711cf517ff0313d40a23c3af  share/themes/Graphite-Blackness/gtk-3.0/gtk.css
 fef6d02ebefa3f33450fecb490d6f6a08feb3db109d3d063598d9ca05b476bf0  share/themes/Graphite-Blackness/gtk-4.0/assets/scalable/check-symbolic.svg
 b54be990b19484b918c989ed43a00f2848afa4799bceb670ea2f0dd628f343bd  share/themes/Graphite-Blackness/gtk-4.0/assets/scalable/check-symbolic@2.svg
 94713575609e189fc74d439b920daff0f9808b5c88209842c60d44021f450fa8  share/themes/Graphite-Blackness/gtk-4.0/assets/scalable/cursor-handle-symbolic.svg
@@ -352,8 +352,8 @@ a6a06adbb33e5144e831629f6e20c373676b29a897e9f56488308be0229ddbbd  share/themes/G
 416f24f800163e413f8689201715832f85df89464d9ca9727398754569870e80  share/themes/Graphite-Blackness/gtk-4.0/assets/scale-vert-marks-before-slider-dark@2.png
 139892cf55508480251bdbdf3dde706140851658a6db8743b7562d71c2fdb562  share/themes/Graphite-Blackness/gtk-4.0/assets/scale-vert-marks-before-slider-disabled-dark.png
 1521f44dd9d881b6dc3782fe4bfca484f115563931270877f681c708a8d7095b  share/themes/Graphite-Blackness/gtk-4.0/assets/scale-vert-marks-before-slider-disabled-dark@2.png
-b7926eb5888d43dd93c894dbefef42c8470b875bfc41b69c021964a5e9ed518d  share/themes/Graphite-Blackness/gtk-4.0/gtk-dark.css
-b7926eb5888d43dd93c894dbefef42c8470b875bfc41b69c021964a5e9ed518d  share/themes/Graphite-Blackness/gtk-4.0/gtk.css
+9e798c36e3f5baa77360ddb6edbb618624b4aa7bfdfe33788d813772df7e8671  share/themes/Graphite-Blackness/gtk-4.0/gtk-dark.css
+9e798c36e3f5baa77360ddb6edbb618624b4aa7bfdfe33788d813772df7e8671  share/themes/Graphite-Blackness/gtk-4.0/gtk.css
 93e797862b257f75f6022ca4131d89babc506e785026d35b112e440f1cc8e204  share/themes/Graphite-Blackness/index.theme
 cc62a2b8de9583076f4fe3dfd1883a4ee8ba7ce2961ce64b50715a2868eed403  install.sh
 605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad  LICENSE-Graphite-GTK

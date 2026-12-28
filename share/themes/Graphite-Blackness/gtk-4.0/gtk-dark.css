@@ -571,19 +571,19 @@ toast button:checked:disabled, infobar.warning > revealer > box button:checked:d
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button {
-  color: rgba(0, 0, 0, 0.6);
+  color: rgba(224, 224, 224, 0.6);
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button:focus, .nautilus-list-view listview.view > row.activatable:selected button:hover, .nautilus-list-view listview.view > row.activatable:selected button:active, .nautilus-list-view listview.view > row.activatable:selected button:checked {
-  color: rgba(0, 0, 0, 0.87);
+  color: #E0E0E0;
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button:disabled {
-  color: rgba(0, 0, 0, 0.26);
+  color: rgba(224, 224, 224, 0.26);
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button:checked:disabled {
-  color: rgba(0, 0, 0, 0.38);
+  color: rgba(224, 224, 224, 0.38);
 }
 
 row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child, row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child:dir(ltr):last-child, row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child:dir(rtl):first-child,
@@ -701,38 +701,145 @@ combobox > .linked:not(.vertical) > button:not(:only-child), splitbutton.suggest
 }
 
 panelstatusbar > menubutton > button:focus,
-panelstatusbar > paneltogglebutton button.image-button:focus, .sidebar-pane placessidebar .navigation-sidebar > row:selected button.sidebar-button:focus, placessidebar .navigation-sidebar > row button.sidebar-button:focus, calendar > header > button:focus, row button.circular:focus, scrollbar button:focus, notebook > header > tabs > arrow:focus, popover.menu box.circular-buttons button.circular.image-button.model:focus, columnview.view > header > button:focus,
-treeview.view > header > button:focus, headerbar popover calendar > header > button:focus, spinbutton.vertical > button:focus, spinbutton:not(.vertical) > button:focus, splitbutton.flat > button:focus,
-splitbutton.flat > menubutton > button:focus, filechooser #pathbarbox > stack > box > button:focus, window.background.messagedialog .response-area > button:focus, window.dialog.message.csd .dialog-action-area > button:focus, .app-notification button:focus, headerbar button:focus:not(.suggested-action):not(.destructive-action), .toolbar button:focus,
-toolbar button:focus, dropdown > .linked:not(.vertical) > button:focus:not(:only-child),
-combobox > .linked:not(.vertical) > button:focus:not(:only-child), splitbutton.suggested-action > button:focus, splitbutton.suggested-action > menubutton > button:focus, splitbutton.destructive-action > button:focus, splitbutton.destructive-action > menubutton > button:focus, splitbutton.opaque > button:focus, splitbutton.opaque > menubutton > button:focus, menubutton.suggested-action > button:focus, menubutton.destructive-action > button:focus, menubutton.opaque > button:focus, menubutton.flat > button:focus, button.flat:focus {
+panelstatusbar > paneltogglebutton button.image-button:focus,
+placessidebar .navigation-sidebar > row button.sidebar-button:focus,
+calendar > header > button:focus,
+row button.circular:focus,
+scrollbar button:focus,
+notebook > header > tabs > arrow:focus,
+popover.menu box.circular-buttons button.circular.image-button.model:focus,
+columnview.view > header > button:focus,
+treeview.view > header > button:focus,
+headerbar popover calendar > header > button:focus,
+spinbutton.vertical > button:focus,
+spinbutton:not(.vertical) > button:focus,
+splitbutton.flat > button:focus,
+splitbutton.flat > menubutton > button:focus,
+filechooser #pathbarbox > stack > box > button:focus,
+window.background.messagedialog .response-area > button:focus,
+window.dialog.message.csd .dialog-action-area > button:focus,
+.app-notification button:focus,
+headerbar button:focus:not(.suggested-action):not(.destructive-action),
+.toolbar button:focus,
+toolbar button:focus,
+dropdown > .linked:not(.vertical) > button:focus:not(:only-child),
+combobox > .linked:not(.vertical) > button:focus:not(:only-child),
+splitbutton.suggested-action > button:focus,
+splitbutton.suggested-action > menubutton > button:focus,
+splitbutton.destructive-action > button:focus,
+splitbutton.destructive-action > menubutton > button:focus,
+splitbutton.opaque > button:focus,
+splitbutton.opaque > menubutton > button:focus,
+menubutton.suggested-action > button:focus,
+menubutton.destructive-action > button:focus,
+menubutton.opaque > button:focus,
+menubutton.flat > button:focus,
+button.flat:focus {
   outline: 2px solid alpha(currentColor, 0.08);
   outline-offset: -2px;
   color: white;
 }
 
+.sidebar-pane placessidebar .navigation-sidebar > row:selected button.sidebar-button:focus {
+  outline: 2px solid alpha(currentColor, 0.08);
+  outline-offset: -2px;
+  color: #E0E0E0;
+}
+
 panelstatusbar > menubutton > button:hover,
-panelstatusbar > paneltogglebutton button.image-button:hover, .sidebar-pane placessidebar .navigation-sidebar > row:selected button.sidebar-button:hover, placessidebar .navigation-sidebar > row button.sidebar-button:hover, calendar > header > button:hover, row button.circular:hover, scrollbar button:hover, notebook > header > tabs > arrow:hover, popover.menu box.circular-buttons button.circular.image-button.model:hover, columnview.view > header > button:hover,
-treeview.view > header > button:hover, headerbar popover calendar > header > button:hover, spinbutton.vertical > button:hover, spinbutton:not(.vertical) > button:hover, splitbutton.flat > button:hover,
-splitbutton.flat > menubutton > button:hover, filechooser #pathbarbox > stack > box > button:hover, window.background.messagedialog .response-area > button:hover, window.dialog.message.csd .dialog-action-area > button:hover, .app-notification button:hover, headerbar button:hover:not(.suggested-action):not(.destructive-action), .toolbar button:hover,
-toolbar button:hover, dropdown > .linked:not(.vertical) > button:hover:not(:only-child),
-combobox > .linked:not(.vertical) > button:hover:not(:only-child), splitbutton.suggested-action > button:hover, splitbutton.suggested-action > menubutton > button:hover, splitbutton.destructive-action > button:hover, splitbutton.destructive-action > menubutton > button:hover, splitbutton.opaque > button:hover, splitbutton.opaque > menubutton > button:hover, menubutton.suggested-action > button:hover, menubutton.destructive-action > button:hover, menubutton.opaque > button:hover, menubutton.flat > button:hover, button.flat:hover {
+panelstatusbar > paneltogglebutton button.image-button:hover,
+placessidebar .navigation-sidebar > row button.sidebar-button:hover,
+calendar > header > button:hover,
+row button.circular:hover,
+scrollbar button:hover,
+notebook > header > tabs > arrow:hover,
+popover.menu box.circular-buttons button.circular.image-button.model:hover,
+columnview.view > header > button:hover,
+treeview.view > header > button:hover,
+headerbar popover calendar > header > button:hover,
+spinbutton.vertical > button:hover,
+spinbutton:not(.vertical) > button:hover,
+splitbutton.flat > button:hover,
+splitbutton.flat > menubutton > button:hover,
+filechooser #pathbarbox > stack > box > button:hover,
+window.background.messagedialog .response-area > button:hover,
+window.dialog.message.csd .dialog-action-area > button:hover,
+.app-notification button:hover,
+headerbar button:hover:not(.suggested-action):not(.destructive-action),
+.toolbar button:hover,
+toolbar button:hover,
+dropdown > .linked:not(.vertical) > button:hover:not(:only-child),
+combobox > .linked:not(.vertical) > button:hover:not(:only-child),
+splitbutton.suggested-action > button:hover,
+splitbutton.suggested-action > menubutton > button:hover,
+splitbutton.destructive-action > button:hover,
+splitbutton.destructive-action > menubutton > button:hover,
+splitbutton.opaque > button:hover,
+splitbutton.opaque > menubutton > button:hover,
+menubutton.suggested-action > button:hover,
+menubutton.destructive-action > button:hover,
+menubutton.opaque > button:hover,
+menubutton.flat > button:hover,
+button.flat:hover {
   background-color: alpha(currentColor, 0.08);
   color: white;
 }
 
+.sidebar-pane placessidebar .navigation-sidebar > row:selected button.sidebar-button:hover {
+  background-color: #2E2E2E;
+  color: #E0E0E0;
+}
+
 panelstatusbar > menubutton > button:active,
-panelstatusbar > paneltogglebutton button.image-button:active, .sidebar-pane placessidebar .navigation-sidebar > row:selected button.sidebar-button:active, placessidebar .navigation-sidebar > row button.sidebar-button:active, calendar > header > button:active, row button.circular:active, scrollbar button:active, notebook > header > tabs > arrow:active, popover.menu box.circular-buttons button.circular.image-button.model:active, columnview.view > header > button:active,
-treeview.view > header > button:active, headerbar popover calendar > header > button:active, spinbutton.vertical > button:active, spinbutton:not(.vertical) > button:active, splitbutton.flat > button:active,
-splitbutton.flat > menubutton > button:active, filechooser #pathbarbox > stack > box > button:active, window.background.messagedialog .response-area > button:active, window.dialog.message.csd .dialog-action-area > button:active, .app-notification button:active, headerbar button:active:not(.suggested-action):not(.destructive-action), .toolbar button:active,
-toolbar button:active, dropdown > .linked:not(.vertical) > button:active:not(:only-child),
-combobox > .linked:not(.vertical) > button:active:not(:only-child), splitbutton.suggested-action > button:active, splitbutton.suggested-action > menubutton > button:active, splitbutton.destructive-action > button:active, splitbutton.destructive-action > menubutton > button:active, splitbutton.opaque > button:active, splitbutton.opaque > menubutton > button:active, menubutton.suggested-action > button:active, menubutton.destructive-action > button:active, menubutton.opaque > button:active, menubutton.flat > button:active, button.flat:active {
+panelstatusbar > paneltogglebutton button.image-button:active,
+placessidebar .navigation-sidebar > row button.sidebar-button:active,
+calendar > header > button:active,
+row button.circular:active,
+scrollbar button:active,
+notebook > header > tabs > arrow:active,
+popover.menu box.circular-buttons button.circular.image-button.model:active,
+columnview.view > header > button:active,
+treeview.view > header > button:active,
+headerbar popover calendar > header > button:active,
+spinbutton.vertical > button:active,
+spinbutton:not(.vertical) > button:active,
+splitbutton.flat > button:active,
+splitbutton.flat > menubutton > button:active,
+filechooser #pathbarbox > stack > box > button:active,
+window.background.messagedialog .response-area > button:active,
+window.dialog.message.csd .dialog-action-area > button:active,
+.app-notification button:active,
+headerbar button:active:not(.suggested-action):not(.destructive-action),
+.toolbar button:active,
+toolbar button:active,
+dropdown > .linked:not(.vertical) > button:active:not(:only-child),
+combobox > .linked:not(.vertical) > button:active:not(:only-child),
+splitbutton.suggested-action > button:active,
+splitbutton.suggested-action > menubutton > button:active,
+splitbutton.destructive-action > button:active,
+splitbutton.destructive-action > menubutton > button:active,
+splitbutton.opaque > button:active,
+splitbutton.opaque > menubutton > button:active,
+menubutton.suggested-action > button:active,
+menubutton.destructive-action > button:active,
+menubutton.opaque > button:active,
+menubutton.flat > button:active,
+button.flat:active {
   transition: all 75ms cubic-bezier(0, 0, 0.2, 1), border-image 225ms cubic-bezier(0, 0, 0.2, 1), background-size 0ms, background-image 0ms;
   animation: ripple 225ms cubic-bezier(0, 0, 0.2, 1) forwards;
   background-image: radial-gradient(circle, alpha(currentColor, 0.08) 10%, transparent 0%);
   background-size: 100% 100%;
   background-color: alpha(currentColor, 0.08);
   color: white;
+}
+
+.sidebar-pane placessidebar .navigation-sidebar > row:selected button.sidebar-button:active {
+  transition: all 75ms cubic-bezier(0, 0, 0.2, 1), border-image 225ms cubic-bezier(0, 0, 0.2, 1), background-size 0ms, background-image 0ms;
+  animation: ripple 225ms cubic-bezier(0, 0, 0.2, 1) forwards;
+  background-image: radial-gradient(circle, alpha(currentColor, 0.08) 10%, transparent 0%);
+  background-size: 100% 100%;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 panelstatusbar > menubutton > button:disabled,
@@ -1676,8 +1783,8 @@ combobox popover listview > row {
 
 dropdown popover listview > row:selected,
 combobox popover listview > row:selected {
-  color: white;
-  background-color: alpha(currentColor, 0.06);
+  color: #E0E0E0;
+  background-color: #2E2E2E;
 }
 
 dropdown popover .dropdown-searchbar,
@@ -2221,8 +2328,9 @@ treeview.view {
 
 columnview.view:selected,
 treeview.view:selected {
-  background-color: alpha(currentColor, 0.1);
+  background-color: #2E2E2E;
   box-shadow: none;
+  color: #E0E0E0;
 }
 
 columnview.view:focus,
@@ -2296,12 +2404,12 @@ treeview.view.expander:hover {
 
 columnview.view.expander:selected,
 treeview.view.expander:selected {
-  color: white;
+  color: #E0E0E0;
 }
 
 columnview.view.expander:selected:hover,
 treeview.view.expander:selected:hover {
-  color: white;
+  color: #E0E0E0;
 }
 
 columnview.view.expander:checked,
@@ -2412,8 +2520,8 @@ menubar > item {
 
 menubar > item:selected {
   transition: none;
-  background-color: alpha(currentColor, 0.1);
-  color: white;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 menubar > item:disabled {
@@ -2484,12 +2592,12 @@ popover.background > contents {
   background-clip: border-box;
   border-radius: 14px;
   color: white;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
 }
 
 popover.background:backdrop > arrow,
 popover.background:backdrop > contents {
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
 }
 
 popover.background modelbutton {
@@ -4176,11 +4284,13 @@ row.activatable:active {
 }
 
 row.activatable:selected {
-  background-color: alpha(currentColor, 0.06);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 row.activatable:selected:hover {
-  background-color: alpha(currentColor, 0.08);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 button row.activatable:focus, button row.activatable:hover, button row.activatable:active, button row.activatable:selected {
@@ -4745,8 +4855,8 @@ columnview row:not(:selected) cell editablelabel.editing:focus-within {
 }
 
 columnview row:not(:selected) cell editablelabel.editing text selection {
-  color: rgba(0, 0, 0, 0.87);
-  background-color: #E0E0E0;
+  color: #E0E0E0;
+  background-color: #2E2E2E;
 }
 
 .rich-list {
@@ -4885,8 +4995,8 @@ calendar > grid > label.day-number {
 }
 
 calendar > grid > label.day-number:selected {
-  color: white;
-  background-color: alpha(currentColor, 0.06);
+  color: #E0E0E0;
+  background-color: #2E2E2E;
 }
 
 calendar > grid > label.day-number.other-month {
@@ -5096,16 +5206,19 @@ separator.sidebar.selection-mode, .selection-mode separator.sidebar {
 }
 
 .navigation-sidebar > row:selected:hover {
-  background-color: #ededed;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .navigation-sidebar > row:selected:focus-visible:focus-within {
   outline: none;
-  background-color: alpha(currentColor, 0.08);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .navigation-sidebar > row:selected:focus-visible:focus-within:hover {
-  background-color: alpha(currentColor, 0.16);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .navigation-sidebar > row:disabled {
@@ -5254,30 +5367,75 @@ paned.vertical > separator.wide {
 /****************
  * Sidebar Pane *
  ****************/
-.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button,
-.sidebar-pane toolbarview > stacksidebar.sidebar > scrolledwindow .navigation-sidebar > row button, listview.view.navigation-sidebar > row button, placessidebar .navigation-sidebar > row:selected button.sidebar-button {
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button,
+.sidebar-pane toolbarview > stacksidebar.sidebar > scrolledwindow .navigation-sidebar > row button,
+listview.view.navigation-sidebar > row button {
   background-color: transparent;
   color: rgba(0, 0, 0, 0.87);
 }
 
-.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:focus, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:focus, listview.view.navigation-sidebar > row button:focus, placessidebar .navigation-sidebar > row:selected button.sidebar-button:focus, .sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:hover, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:hover, listview.view.navigation-sidebar > row button:hover, placessidebar .navigation-sidebar > row:selected button.sidebar-button:hover, .sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:active, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:active, listview.view.navigation-sidebar > row button:active, placessidebar .navigation-sidebar > row:selected button.sidebar-button:active, .sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:checked, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:checked, listview.view.navigation-sidebar > row button:checked, placessidebar .navigation-sidebar > row:selected button.sidebar-button:checked {
+placessidebar .navigation-sidebar > row:selected button.sidebar-button {
+  background-color: transparent;
+  color: #E0E0E0;
+}
+
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:focus,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:focus,
+listview.view.navigation-sidebar > row button:focus,
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:hover,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:hover,
+listview.view.navigation-sidebar > row button:hover,
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:active,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:active,
+listview.view.navigation-sidebar > row button:active,
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:checked,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:checked,
+listview.view.navigation-sidebar > row button:checked {
   color: rgba(0, 0, 0, 0.87);
 }
 
-.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:hover, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:hover, listview.view.navigation-sidebar > row button:hover, placessidebar .navigation-sidebar > row:selected button.sidebar-button:hover {
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:focus,
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:hover,
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:active,
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:checked {
+  color: #E0E0E0;
+}
+
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:hover,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:hover,
+listview.view.navigation-sidebar > row button:hover {
   background-color: alpha(currentColor, 0.08);
+}
+
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:hover {
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:active, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:active, listview.view.navigation-sidebar > row button:active, placessidebar .navigation-sidebar > row:selected button.sidebar-button:active {
   background-color: alpha(currentColor, 0.12);
 }
 
-.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:checked, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:checked, listview.view.navigation-sidebar > row button:checked, placessidebar .navigation-sidebar > row:selected button.sidebar-button:checked {
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:checked,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:checked,
+listview.view.navigation-sidebar > row button:checked {
   background-color: alpha(currentColor, 0.1);
 }
 
-.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:disabled, .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:disabled, listview.view.navigation-sidebar > row button:disabled, placessidebar .navigation-sidebar > row:selected button.sidebar-button:disabled {
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:checked {
+  background-color: #2E2E2E;
+  color: #E0E0E0;
+}
+
+.sidebar-pane placessidebar .navigation-sidebar > row button.sidebar-button:disabled,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row button:disabled,
+listview.view.navigation-sidebar > row button:disabled {
   color: rgba(0, 0, 0, 0.38);
+}
+
+placessidebar .navigation-sidebar > row:selected button.sidebar-button:disabled {
+  color: rgba(224, 224, 224, 0.38);
 }
 
 .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row,
@@ -5294,12 +5452,13 @@ paned.vertical > separator.wide {
 
 .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row:selected,
 .sidebar-pane toolbarview > stacksidebar.sidebar > scrolledwindow .navigation-sidebar > row:selected, listview.view.navigation-sidebar > row:selected {
-  background-color: #0F0F0F;
+  background-color: #2E2E2E;
   color: #E0E0E0;
 }
 
 .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row:selected:hover, listview.view.navigation-sidebar > row:selected:hover {
-  background-color: #242424;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row:disabled,
@@ -5466,7 +5625,8 @@ paned.vertical > separator.wide {
 }
 
 .sidebar-pane placessidebar .navigation-sidebar > row:selected {
-  background-color: #0F0F0F;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .sidebar-pane placessidebar .navigation-sidebar > row:selected,
@@ -5476,7 +5636,8 @@ paned.vertical > separator.wide {
 }
 
 .sidebar-pane placessidebar .navigation-sidebar > row:selected:hover {
-  background-color: #242424;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .sidebar-pane placessidebar .navigation-sidebar > row.sidebar-new-bookmark-row {
@@ -6272,12 +6433,12 @@ window.csd {
   transition: none;
   margin: 0;
   padding: 0;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2), 0 10px 18px rgba(0, 0, 0, 0.14), 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 2px #E0E0E0, 0 1px 2px transparent, 0 3px 4px transparent, 0 1px 6px transparent;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2), 0 10px 18px rgba(0, 0, 0, 0.14), 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 2px #CCCCCC, 0 1px 2px transparent, 0 3px 4px transparent, 0 1px 6px transparent;
 }
 
 window.csd:backdrop {
   transition: none;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 3px 4px rgba(0, 0, 0, 0.14), 0 1px 6px rgba(0, 0, 0, 0.12), 0 0 0 2px #E0E0E0, 0 3px 8px transparent, 0 10px 18px transparent, 0 8px 24px transparent;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 3px 4px rgba(0, 0, 0, 0.14), 0 1px 6px rgba(0, 0, 0, 0.12), 0 0 0 2px #CCCCCC, 0 3px 8px transparent, 0 10px 18px transparent, 0 8px 24px transparent;
 }
 
 window.csd.maximized, window.csd.fullscreen, window.csd.tiled, window.csd.tiled-top, window.csd.tiled-right, window.csd.tiled-bottom, window.csd.tiled-left {
@@ -6302,7 +6463,7 @@ window.solid-csd {
   padding: 2px;
   border-radius: 0;
   background-color: #0F0F0F;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
 }
 
 window.solid-csd:backdrop {
@@ -6310,7 +6471,7 @@ window.solid-csd:backdrop {
 }
 
 window.ssd {
-  box-shadow: 0 0 0 2px #E0E0E0;
+  box-shadow: 0 0 0 2px #CCCCCC;
 }
 
 windowcontrols {
@@ -6349,17 +6510,26 @@ windowcontrols > button:not(.suggested-action):not(.destructive-action).close:ac
 }
 
 gridview > child:selected, row:selected, calendar:selected {
-  background-color: alpha(currentColor, 0.06);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
-dialog-host > dialog.view sheet:selected, .view:selected, iconview:selected, flowbox > flowboxchild:selected, calendar > grid > label.today {
+calendar > grid > label.today {
   color: #E0E0E0;
   background-color: rgba(224, 224, 224, 0.2);
 }
 
+dialog-host > dialog.view sheet:selected,
+.view:selected,
+iconview:selected,
+flowbox > flowboxchild:selected {
+  color: #E0E0E0;
+  background-color: #2E2E2E;
+}
+
 text > selection, label > selection, calendar > grid > label.today:selected, stacksidebar row:selected, .navigation-sidebar > row:selected, placessidebar .navigation-sidebar > row:selected {
-  color: rgba(0, 0, 0, 0.87);
-  background-color: #E0E0E0;
+  color: #E0E0E0;
+  background-color: #2E2E2E;
 }
 
 .monospace {
@@ -6573,8 +6743,9 @@ popover.entry-completion > contents {
 }
 
 .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected {
-  background-color: #0F0F0F;
+  background-color: #2E2E2E;
   font-weight: 700;
+  color: #E0E0E0;
 }
 
 .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected image.sidebar-icon, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected label.sidebar-label, .nautilus-window flap.unfolded > placessidebar > scrolledwindow > viewport > list.navigation-sidebar > row.activatable:selected button.sidebar-button {
@@ -6748,12 +6919,12 @@ popover.entry-completion > contents {
 }
 
 .nautilus-list-view listview.view > row.activatable:selected {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .nautilus-list-view listview.view > row.activatable:selected expander, .nautilus-list-view listview.view > row.activatable:selected .dim-label, .nautilus-list-view listview.view > row.activatable:selected label.subtitle {
-  color: rgba(0, 0, 0, 0.87);
+  color: #E0E0E0;
 }
 
 .nautilus-list-view listview.view > row.activatable > cell {
@@ -7146,8 +7317,8 @@ datechooser button.day.flat.text-button:selected,
 datechooser button.day.flat.text-button.today:selected,
 datechooser button.day.flat.text-button:selected:focus,
 datechooser button.day.flat.text-button.today:selected:focus {
-  background-image: image(#E0E0E0);
-  color: rgba(0, 0, 0, 0.87);
+  background-image: image(#2E2E2E);
+  color: #E0E0E0;
   font-weight: bold;
 }
 
@@ -7156,7 +7327,7 @@ datechooser button.day.flat.text-button:selected dot,
 datechooser button.day.flat.text-button.today:selected dot,
 datechooser button.day.flat.text-button:selected:focus dot,
 datechooser button.day.flat.text-button.today:selected:focus dot {
-  background-color: rgba(0, 0, 0, 0.87);
+  background-color: #E0E0E0;
 }
 
 datechooser button.day.text-button.today,
@@ -7581,8 +7752,8 @@ screenshot-carousel box.frame.view {
 }
 
 .polari-room-list .sidebar > row.activatable:selected {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .polari-room-list popover.background > arrow,
@@ -8199,7 +8370,7 @@ floating-sheet > dimming {
 floating-sheet > sheet {
   border-radius: 12px;
   outline: none;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2), 0 10px 18px rgba(0, 0, 0, 0.14), 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 2px #E0E0E0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2), 0 10px 18px rgba(0, 0, 0, 0.14), 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 2px #CCCCCC;
 }
 
 dialog.bottom-sheet:not(.narrow) sheet {
@@ -8463,10 +8634,10 @@ text widgets and the like base background color */
 @define-color theme_base_color #0F0F0F;
 /*
 base background color of selections */
-@define-color theme_selected_bg_color #E0E0E0;
+@define-color theme_selected_bg_color #2E2E2E;
 /*
 text/foreground color of selections */
-@define-color theme_selected_fg_color rgba(0, 0, 0, 0.87);
+@define-color theme_selected_fg_color #E0E0E0;
 /*
 base background color of insensitive widgets */
 @define-color insensitive_bg_color #0F0F0F;
@@ -8490,10 +8661,10 @@ text widgets and the like base background color on backdrop windows */
 @define-color theme_unfocused_base_color #0F0F0F;
 /*
 base background color of selections on backdrop windows */
-@define-color theme_unfocused_selected_bg_color #E0E0E0;
+@define-color theme_unfocused_selected_bg_color #2E2E2E;
 /*
 text/foreground color of selections on backdrop windows */
-@define-color theme_unfocused_selected_fg_color rgba(0, 0, 0, 0.87);
+@define-color theme_unfocused_selected_fg_color #E0E0E0;
 /*
 insensitive color on backdrop windows */
 @define-color unfocused_insensitive_color rgba(255, 255, 255, 0.5);

@@ -41,21 +41,32 @@
   outline-color: alpha(currentColor, 0.1);
 }
 
-XfdesktopIconView.view:active, calendar.raven-calendar:selected, .budgie-popover.budgie-menu button.flat:not(.image-button):not(.indicator-item):checked, box.vertical > widget > widget:selected, calendar:selected, row:selected, treeview.view:selected:not(.progressbar):not(.trough), modelbutton.flat:selected,
-.menuitem.button.flat:selected {
+XfdesktopIconView.view:active,
+.budgie-popover.budgie-menu button.flat:not(.image-button):not(.indicator-item):checked {
   color: white;
   background-color: #272727;
 }
 
+calendar.raven-calendar:selected,
+box.vertical > widget > widget:selected,
+calendar:selected,
+row:selected,
+treeview.view:selected:not(.progressbar):not(.trough),
+modelbutton.flat:selected,
+.menuitem.button.flat:selected {
+  color: #E0E0E0;
+  background-color: #2E2E2E;
+}
+
 .nemo-window .view selection, .nemo-window .view:selected, .nautilus-window notebook .view:not(treeview) selection, .nautilus-window notebook .view:not(treeview):selected, .nautilus-window flowboxchild:selected .icon-item-background, flowbox flowboxchild:selected, .background.csd .view:selected {
   color: #E0E0E0;
-  background-color: rgba(224, 224, 224, 0.2);
+  background-color: #2E2E2E;
 }
 
 .nemo-window .nemo-window-pane widget.entry:selected, window.background.csd evview.view.content-view:selected, window.background.csd evview.view.content-view:selected:backdrop, spinbutton.vertical selection, spinbutton:not(.vertical) selection,
 entry selection, label selection, textview text selection:focus, textview text selection, widget.view:selected, .view:selected {
-  color: rgba(0, 0, 0, 0.87);
-  background-color: #E0E0E0;
+  color: #E0E0E0;
+  background-color: #2E2E2E;
 }
 
 .linked:not(.vertical) > button, .linked:not(.vertical) > spinbutton.vertical, .linked:not(.vertical) > spinbutton:not(.vertical), .linked:not(.vertical) > entry {
@@ -135,8 +146,8 @@ entry selection, label selection, textview text selection:focus, textview text s
 }
 
 .gtkstyle-fallback:selected {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .view {
@@ -1898,7 +1909,7 @@ window.background.csd treeview.view:not(:selected):not(:hover):not(.progressbar)
 }
 
 treeview.view:selected:not(.progressbar):not(.trough) {
-  background-image: image(alpha(currentColor, 0.1));
+  background-image: none;
 }
 
 treeview.view:hover, treeview.view:selected {
@@ -2037,8 +2048,8 @@ menubar > menuitem,
 menubar > menuitem:hover,
 .menubar > menuitem:hover {
   transition: none;
-  background-color: alpha(currentColor, 0.1);
-  color: white;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 menubar > menuitem:disabled,
@@ -2063,7 +2074,7 @@ menu,
   background-color: #121212;
   background-clip: border-box;
   border-radius: 12px;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
 }
 
 .csd menu, .csd .menu, .csd .context-menu {
@@ -2087,20 +2098,20 @@ menu menuitem:hover,
 .menu menuitem:hover,
 .context-menu menuitem:hover {
   transition: none;
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 menu menuitem:hover accelerator,
 .menu menuitem:hover accelerator,
 .context-menu menuitem:hover accelerator {
-  color: rgba(0, 0, 0, 0.6);
+  color: rgba(224, 224, 224, 0.6);
 }
 
 menu menuitem:hover:disabled accelerator,
 .menu menuitem:hover:disabled accelerator,
 .context-menu menuitem:hover:disabled accelerator {
-  color: rgba(0, 0, 0, 0.26);
+  color: rgba(224, 224, 224, 0.26);
 }
 
 menu menuitem:disabled,
@@ -2153,7 +2164,8 @@ menu menuitem label:dir(rtl), menu menuitem label:dir(ltr),
 menu .view:selected,
 .menu .view:selected,
 .context-menu .view:selected {
-  background-color: #2a2a2a;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 menu > arrow,
@@ -2215,7 +2227,7 @@ popover.background {
 }
 
 popover.background, .csd popover.background {
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
   box-shadow: none;
 }
 
@@ -3522,7 +3534,7 @@ row:selected {
 
 row:selected image,
 row:selected label {
-  color: white;
+  color: #E0E0E0;
 }
 
 row:selected button image,
@@ -3758,13 +3770,13 @@ stacksidebar.sidebar row {
 }
 
 stacksidebar.sidebar row:selected {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
   font-weight: 500;
 }
 
 stacksidebar.sidebar row:selected label, stacksidebar.sidebar row:selected image {
-  color: rgba(0, 0, 0, 0.87);
+  color: #E0E0E0;
 }
 
 stacksidebar.sidebar row + row {
@@ -3813,12 +3825,13 @@ placessidebar.sidebar row > revealer {
 }
 
 placessidebar.sidebar row:selected {
-  background-color: #E0E0E0;
+  background-color: #2E2E2E;
   font-weight: 500;
+  color: #E0E0E0;
 }
 
 placessidebar.sidebar row:selected, placessidebar.sidebar row:selected image.sidebar-icon, placessidebar.sidebar row:selected button.sidebar-button {
-  color: rgba(0, 0, 0, 0.87);
+  color: #E0E0E0;
 }
 
 placessidebar.sidebar row:disabled {
@@ -4149,7 +4162,7 @@ decoration {
   transition: none;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2), 0 10px 18px rgba(0, 0, 0, 0.14), 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 50px transparent;
   border-radius: 14px;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
   background-clip: border-box;
   margin: 10px;
 }
@@ -4157,7 +4170,7 @@ decoration {
 decoration:backdrop {
   transition: box-shadow 75ms cubic-bezier(0, 0, 0.2, 1);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 3px 4px rgba(0, 0, 0, 0.14), 0 1px 6px rgba(0, 0, 0, 0.12), 0 0 50px transparent;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
   background-clip: border-box;
 }
 
@@ -4171,7 +4184,7 @@ decoration:backdrop {
 
 .ssd decoration {
   margin: 0;
-  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.16), 0 0 0 2px #E0E0E0;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.16), 0 0 0 2px #CCCCCC;
   border: none;
   border-radius: 12px 12px 0 0;
 }
@@ -4179,7 +4192,7 @@ decoration:backdrop {
 .csd.popup decoration {
   border-radius: 12px;
   border-radius: 14px;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
   background-clip: border-box;
 }
 
@@ -4195,7 +4208,7 @@ tooltip.csd decoration {
   border-radius: 0;
   box-shadow: none;
   background-color: #0F0F0F;
-  border: 2px solid #E0E0E0;
+  border: 2px solid #CCCCCC;
 }
 
 .solid-csd decoration:backdrop {
@@ -4443,8 +4456,9 @@ popover.emoji-completion .emoji:hover {
 }
 
 .nautilus-window.background.csd placessidebar > viewport.frame > list > row.activatable:selected {
-  background-color: #0F0F0F;
+  background-color: #2E2E2E;
   font-weight: 700;
+  color: #E0E0E0;
 }
 
 .nautilus-window.background.csd placessidebar > viewport.frame > list > row.activatable:selected, .nautilus-window.background.csd placessidebar > viewport.frame > list > row.activatable:selected image.sidebar-icon, .nautilus-window.background.csd placessidebar > viewport.frame > list > row.activatable:selected label.sidebar-label, .nautilus-window.background.csd placessidebar > viewport.frame > list > row.activatable:selected button.sidebar-button {
@@ -4891,7 +4905,8 @@ window.background.csd > box.vertical > overlay > stack > box.vertical > box.hori
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > list > row.activatable:selected,
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > scrolledwindow > viewport.frame > list > row.activatable:selected,
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > box.vertical > stack > scrolledwindow > viewport.frame > list > row.activatable:selected, hdyleaflet > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected, leaflet > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected, box.horizontal > stack.background > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected, list.navigation-sidebar > row:selected {
-  background-color: #E0E0E0;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > list > row.activatable:selected,
@@ -4901,7 +4916,7 @@ window.background.csd > box.vertical > overlay > stack > box.vertical > box.hori
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > box.vertical > stack > scrolledwindow > viewport.frame > list > row.activatable:selected image, hdyleaflet > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected image, leaflet > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected image, box.horizontal > stack.background > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected image, list.navigation-sidebar > row:selected image, window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > list > row.activatable:selected label,
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > scrolledwindow > viewport.frame > list > row.activatable:selected label,
 window.background.csd > box.vertical > overlay > stack > box.vertical > box.horizontal > revealer > stack > box.vertical > stack > scrolledwindow > viewport.frame > list > row.activatable:selected label, hdyleaflet > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected label, leaflet > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected label, box.horizontal > stack.background > box.vertical > scrolledwindow > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected label, list.navigation-sidebar > row:selected label {
-  color: rgba(0, 0, 0, 0.87);
+  color: #E0E0E0;
 }
 
 .tweak-categories {
@@ -5258,8 +5273,8 @@ window.background > box.vertical > toolbar.primary-toolbar > toolitem > .linked 
 }
 
 .polari-room-list .sidebar > row.activatable:selected {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 stack.view.polari-entry-area {
@@ -5673,7 +5688,7 @@ overlay grid.horizontal > revealer > scrolledwindow.frame:dir(rtl) {
 }
 
 .side-panel .view:selected {
-  background-image: image(#E0E0E0);
+  background-image: image(#2E2E2E);
 }
 
 .side-panel .view:selected:hover {
@@ -5990,10 +6005,16 @@ window#GearyMainWindow.background.csd stack#conversation_viewer .geary-composer-
   padding: 6px;
 }
 
-.geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view:selected, .geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view:active {
+.geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view:active {
   border-radius: 6px;
   background-color: #E0E0E0;
   color: rgba(0, 0, 0, 0.87);
+}
+
+.geary-main-window.unified frame.geary-conversation-frame scrolledwindow treeview.view:selected {
+  border-radius: 6px;
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .geary-main-window.unified separator.geary-sidebar-pane-separator {
@@ -6117,13 +6138,13 @@ window.background.csd.unified > decoration,
 window.background.csd.unified > decoration-overlay {
   border-radius: 12px;
   border: none;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 3px 4px rgba(0, 0, 0, 0.14), 0 1px 6px rgba(0, 0, 0, 0.12), 0 0 0 2px #E0E0E0, 0 0 16px transparent;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 3px 4px rgba(0, 0, 0, 0.14), 0 1px 6px rgba(0, 0, 0, 0.12), 0 0 0 2px #CCCCCC, 0 0 16px transparent;
 }
 
 window.background.csd.unified:backdrop,
 window.background.csd.unified > decoration:backdrop,
 window.background.csd.unified > decoration-overlay:backdrop {
-  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24), 0 2px 3px rgba(0, 0, 0, 0.17), 0 0 0 2px #E0E0E0, 0 0 16px transparent;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24), 0 2px 3px rgba(0, 0, 0, 0.17), 0 0 0 2px #CCCCCC, 0 0 16px transparent;
 }
 
 window.background.csd.unified.tiled > decoration-overlay, window.background.csd.unified.tiled-top > decoration-overlay, window.background.csd.unified.tiled-right > decoration-overlay, window.background.csd.unified.tiled-bottom > decoration-overlay, window.background.csd.unified.tiled-left > decoration-overlay, window.background.csd.unified.maximized > decoration-overlay, window.background.csd.unified.fullscreen > decoration-overlay {
@@ -6264,8 +6285,8 @@ window.background.chromium textview.view {
 }
 
 window.background.chromium treeview.view.cell:selected:focus {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 window.background.chromium treeview.view button {
@@ -6293,8 +6314,8 @@ tooltip.background.chromium {
 }
 
 #MozillaGtkWidget > widget text:selected {
-  background-color: #E0E0E0;
-  color: rgba(0, 0, 0, 0.87);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 #MozillaGtkWidget > widget > separator {
@@ -6549,7 +6570,7 @@ UnityDecoration .menuitem {
 UnityDecoration .menuitem:hover {
   box-shadow: inset 0 -2px currentColor;
   background-color: transparent;
-  color: white;
+  color: #E0E0E0;
 }
 
 .background:not(.csd) headerbar:not(.titlebar) {
@@ -6577,11 +6598,16 @@ UnityPanelWidget:backdrop,
   color: rgba(255, 255, 255, 0.7);
 }
 
-.unity-panel.menubar.menuitem:hover,
 .unity-panel.menubar .menuitem *:hover {
   box-shadow: inset 0 -2px currentColor;
   background-color: transparent;
   color: white;
+}
+
+.unity-panel.menubar.menuitem:hover {
+  box-shadow: inset 0 -2px currentColor;
+  background-color: transparent;
+  color: #E0E0E0;
 }
 
 .menu IdoPlaybackMenuItem.menuitem:active {
@@ -6641,7 +6667,7 @@ MatePanelAppletFrameDBus {
 }
 
 .mate-panel-menu-bar menubar > menuitem:hover {
-  color: white;
+  color: #E0E0E0;
 }
 
 .mate-panel-menu-bar menubar > menuitem:disabled {
@@ -6933,7 +6959,8 @@ na-tray-applet {
 
 .caja-desktop.view .entry:selected,
 .caja-navigation-window .view .entry:selected {
-  background-color: alpha(currentColor, 0.06);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .caja-desktop.view .entry {
@@ -6943,7 +6970,8 @@ na-tray-applet {
 }
 
 .caja-desktop.view .entry:selected {
-  background-color: alpha(currentColor, 0.06);
+  background-color: #2E2E2E;
+  color: #E0E0E0;
 }
 
 .caja-navigation-window statusbar {
@@ -7420,10 +7448,14 @@ MsdOsdWindow.background.osd .progressbar {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.budgie-panel menubar > menuitem:hover, .budgie-panel menubar > menuitem:active,
-.budgie-panel .menubar > menuitem:hover,
+.budgie-panel menubar > menuitem:active,
 .budgie-panel .menubar > menuitem:active {
   color: white;
+}
+
+.budgie-panel menubar > menuitem:hover,
+.budgie-panel .menubar > menuitem:hover {
+  color: #E0E0E0;
 }
 
 .budgie-panel #tasklist-button {
@@ -7603,13 +7635,22 @@ frame.raven-frame > border {
   margin-bottom: 4px;
 }
 
-.raven .audio-widget list.devices-list.sound-devices > row.activatable:selected, .raven .audio-widget list.devices-list.sound-devices > row.activatable:checked {
+.raven .audio-widget list.devices-list.sound-devices > row.activatable:checked {
   background-color: rgba(255, 255, 255, 0.06);
   color: white;
 }
 
-.raven .audio-widget list.devices-list.sound-devices > row.activatable:selected label, .raven .audio-widget list.devices-list.sound-devices > row.activatable:checked label {
+.raven .audio-widget list.devices-list.sound-devices > row.activatable:selected {
+  background-color: #2E2E2E;
+  color: #E0E0E0;
+}
+
+.raven .audio-widget list.devices-list.sound-devices > row.activatable:checked label {
   color: white;
+}
+
+.raven .audio-widget list.devices-list.sound-devices > row.activatable:selected label {
+  color: #E0E0E0;
 }
 
 .raven .audio-widget list.devices-list.sound-devices > row.activatable label {
@@ -7891,7 +7932,7 @@ window.background.csd.thunar > grid.horizontal > paned.horizontal > scrolledwind
 }
 
 #panel_window menubar > menuitem:hover {
-  color: white;
+  color: #E0E0E0;
 }
 
 #panel_window menubar > menuitem:disabled label {
@@ -8094,10 +8135,10 @@ text widgets and the like base background color */
 @define-color theme_base_color #0F0F0F;
 /*
 base background color of selections */
-@define-color theme_selected_bg_color #E0E0E0;
+@define-color theme_selected_bg_color #2E2E2E;
 /*
 text/foreground color of selections */
-@define-color theme_selected_fg_color rgba(0, 0, 0, 0.87);
+@define-color theme_selected_fg_color #E0E0E0;
 /*
 base background color of insensitive widgets */
 @define-color insensitive_bg_color #0F0F0F;
@@ -8121,10 +8162,10 @@ text widgets and the like base background color on backdrop windows */
 @define-color theme_unfocused_base_color #0F0F0F;
 /*
 base background color of selections on backdrop windows */
-@define-color theme_unfocused_selected_bg_color #E0E0E0;
+@define-color theme_unfocused_selected_bg_color #2E2E2E;
 /*
 text/foreground color of selections on backdrop windows */
-@define-color theme_unfocused_selected_fg_color rgba(0, 0, 0, 0.87);
+@define-color theme_unfocused_selected_fg_color #E0E0E0;
 /*
 insensitive color on backdrop windows */
 @define-color unfocused_insensitive_color rgba(255, 255, 255, 0.5);
