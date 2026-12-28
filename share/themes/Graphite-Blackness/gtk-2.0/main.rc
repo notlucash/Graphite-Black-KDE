@@ -2703,3 +2703,15 @@ widget_class "*<GtkCellView>"                                      style "disabl
 
 # GTK tooltips
 widget "gtk-tooltip*"                                              style "tooltip"
+
+# Original Graphite item-selection colors
+style "graphite_item_selection" {
+  bg[SELECTED]   = "#414141"
+  base[SELECTED] = "#414141"
+  base[ACTIVE]   = "#414141"
+  fg[SELECTED]   = @fg_color
+  text[SELECTED] = @text_color
+  text[ACTIVE]   = @text_color
+}
+class "GtkIconView" style "graphite_item_selection"
+class "GtkTreeView" style "graphite_item_selection"

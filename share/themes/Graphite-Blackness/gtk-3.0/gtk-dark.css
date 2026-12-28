@@ -50,23 +50,40 @@ XfdesktopIconView.view:active,
 calendar.raven-calendar:selected,
 box.vertical > widget > widget:selected,
 calendar:selected,
-row:selected,
-treeview.view:selected:not(.progressbar):not(.trough),
 modelbutton.flat:selected,
 .menuitem.button.flat:selected {
   color: #E0E0E0;
   background-color: #2E2E2E;
 }
 
-.nemo-window .view selection, .nemo-window .view:selected, .nautilus-window notebook .view:not(treeview) selection, .nautilus-window notebook .view:not(treeview):selected, .nautilus-window flowboxchild:selected .icon-item-background, flowbox flowboxchild:selected, .background.csd .view:selected {
-  color: #E0E0E0;
-  background-color: #2E2E2E;
+row:selected,
+treeview.view:selected:not(.progressbar):not(.trough) {
+  color: white;
+  background-color: #272727;
 }
 
-.nemo-window .nemo-window-pane widget.entry:selected, window.background.csd evview.view.content-view:selected, window.background.csd evview.view.content-view:selected:backdrop, spinbutton.vertical selection, spinbutton:not(.vertical) selection,
-entry selection, label selection, textview text selection:focus, textview text selection, widget.view:selected, .view:selected {
+.nemo-window .view selection, .nemo-window .view:selected, .nautilus-window notebook .view:not(treeview) selection, .nautilus-window notebook .view:not(treeview):selected, .nautilus-window flowboxchild:selected .icon-item-background, flowbox flowboxchild:selected, .background.csd .view:selected {
   color: #E0E0E0;
-  background-color: #2E2E2E;
+  background-color: rgba(224, 224, 224, 0.2);
+}
+
+.nemo-window .nemo-window-pane widget.entry:selected,
+window.background.csd evview.view.content-view:selected,
+window.background.csd evview.view.content-view:selected:backdrop,
+spinbutton.vertical selection,
+spinbutton:not(.vertical) selection,
+entry selection,
+label selection,
+textview text selection:focus,
+textview text selection {
+  color: #FFFFFF;
+  background-color: #666666;
+}
+
+widget.view:selected,
+.view:selected {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #E0E0E0;
 }
 
 .linked:not(.vertical) > button, .linked:not(.vertical) > spinbutton.vertical, .linked:not(.vertical) > spinbutton:not(.vertical), .linked:not(.vertical) > entry {
@@ -1909,7 +1926,7 @@ window.background.csd treeview.view:not(:selected):not(:hover):not(.progressbar)
 }
 
 treeview.view:selected:not(.progressbar):not(.trough) {
-  background-image: none;
+  background-image: image(alpha(currentColor, 0.1));
 }
 
 treeview.view:hover, treeview.view:selected {
@@ -3534,7 +3551,7 @@ row:selected {
 
 row:selected image,
 row:selected label {
-  color: #E0E0E0;
+  color: white;
 }
 
 row:selected button image,
@@ -5688,10 +5705,12 @@ overlay grid.horizontal > revealer > scrolledwindow.frame:dir(rtl) {
 }
 
 .side-panel .view:selected {
+  color: #E0E0E0;
   background-image: image(#2E2E2E);
 }
 
 .side-panel .view:selected:hover {
+  color: #1D1D1D;
   background-image: image(rgba(210, 210, 210, 0.9896));
 }
 
@@ -6314,8 +6333,8 @@ tooltip.background.chromium {
 }
 
 #MozillaGtkWidget > widget text:selected {
-  background-color: #2E2E2E;
-  color: #E0E0E0;
+  background-color: #666666;
+  color: #FFFFFF;
 }
 
 #MozillaGtkWidget > widget > separator {
@@ -6959,8 +6978,8 @@ na-tray-applet {
 
 .caja-desktop.view .entry:selected,
 .caja-navigation-window .view .entry:selected {
-  background-color: #2E2E2E;
-  color: #E0E0E0;
+  background-color: #666666;
+  color: #FFFFFF;
 }
 
 .caja-desktop.view .entry {
@@ -6970,8 +6989,8 @@ na-tray-applet {
 }
 
 .caja-desktop.view .entry:selected {
-  background-color: #2E2E2E;
-  color: #E0E0E0;
+  background-color: #666666;
+  color: #FFFFFF;
 }
 
 .caja-navigation-window statusbar {
@@ -8135,10 +8154,10 @@ text widgets and the like base background color */
 @define-color theme_base_color #0F0F0F;
 /*
 base background color of selections */
-@define-color theme_selected_bg_color #2E2E2E;
+@define-color theme_selected_bg_color #666666;
 /*
 text/foreground color of selections */
-@define-color theme_selected_fg_color #E0E0E0;
+@define-color theme_selected_fg_color #FFFFFF;
 /*
 base background color of insensitive widgets */
 @define-color insensitive_bg_color #0F0F0F;
@@ -8162,10 +8181,10 @@ text widgets and the like base background color on backdrop windows */
 @define-color theme_unfocused_base_color #0F0F0F;
 /*
 base background color of selections on backdrop windows */
-@define-color theme_unfocused_selected_bg_color #2E2E2E;
+@define-color theme_unfocused_selected_bg_color #666666;
 /*
 text/foreground color of selections on backdrop windows */
-@define-color theme_unfocused_selected_fg_color #E0E0E0;
+@define-color theme_unfocused_selected_fg_color #FFFFFF;
 /*
 insensitive color on backdrop windows */
 @define-color unfocused_insensitive_color rgba(255, 255, 255, 0.5);

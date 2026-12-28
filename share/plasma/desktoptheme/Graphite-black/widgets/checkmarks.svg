@@ -92,7 +92,7 @@
     <path
        d="m 10,23.625 c -5.175,0 -9.375,4.2 -9.375,9.375 0,5.175 4.2,9.375 9.375,9.375 5.175,0 9.375,-4.2 9.375,-9.375 0,-5.175 -4.2,-9.375 -9.375,-9.375 z"
        id="path4"
-       class="ColorScheme-Highlight"
+       class="ColorScheme-ViewHover"
        fill="currentColor"
        style="stroke-width:0.9375" />
     <path
@@ -112,7 +112,7 @@
     <path
        d="m 57,0.625 c -5.175,0 -9.375,4.2 -9.375,9.375 0,5.175 4.2,9.375 9.375,9.375 5.175,0 9.375,-4.2 9.375,-9.375 0,-5.175 -4.2,-9.375 -9.375,-9.375 z"
        id="path12"
-       class="ColorScheme-Highlight"
+       class="ColorScheme-ViewHover"
        fill="currentColor"
        style="stroke-width:0.9375" />
     <path

@@ -571,19 +571,19 @@ toast button:checked:disabled, infobar.warning > revealer > box button:checked:d
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button {
-  color: rgba(224, 224, 224, 0.6);
+  color: rgba(0, 0, 0, 0.6);
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button:focus, .nautilus-list-view listview.view > row.activatable:selected button:hover, .nautilus-list-view listview.view > row.activatable:selected button:active, .nautilus-list-view listview.view > row.activatable:selected button:checked {
-  color: #E0E0E0;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button:disabled {
-  color: rgba(224, 224, 224, 0.26);
+  color: rgba(0, 0, 0, 0.26);
 }
 
 .nautilus-list-view listview.view > row.activatable:selected button:checked:disabled {
-  color: rgba(224, 224, 224, 0.38);
+  color: rgba(0, 0, 0, 0.38);
 }
 
 row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child, row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child:dir(ltr):last-child, row.spin spinbutton > button.image-button.up:not(.flat):not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):last-child:dir(rtl):first-child,
@@ -1171,12 +1171,12 @@ menubutton.osd {
 
 menubutton.suggested-action {
   background-color: #E0E0E0;
-  color: white;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 menubutton.destructive-action {
   background-color: #F28B82;
-  color: white;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 menubutton.opaque {
@@ -1309,12 +1309,12 @@ splitbutton.flat > menubutton > button {
 
 splitbutton.suggested-action {
   background-color: #E0E0E0;
-  color: white;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 splitbutton.destructive-action {
   background-color: #F28B82;
-  color: white;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 splitbutton.opaque {
@@ -2328,9 +2328,8 @@ treeview.view {
 
 columnview.view:selected,
 treeview.view:selected {
-  background-color: #2E2E2E;
+  background-color: alpha(currentColor, 0.1);
   box-shadow: none;
-  color: #E0E0E0;
 }
 
 columnview.view:focus,
@@ -2404,12 +2403,12 @@ treeview.view.expander:hover {
 
 columnview.view.expander:selected,
 treeview.view.expander:selected {
-  color: #E0E0E0;
+  color: white;
 }
 
 columnview.view.expander:selected:hover,
 treeview.view.expander:selected:hover {
-  color: #E0E0E0;
+  color: white;
 }
 
 columnview.view.expander:checked,
@@ -4855,8 +4854,8 @@ columnview row:not(:selected) cell editablelabel.editing:focus-within {
 }
 
 columnview row:not(:selected) cell editablelabel.editing text selection {
-  color: #E0E0E0;
-  background-color: #2E2E2E;
+  color: #FFFFFF;
+  background-color: #666666;
 }
 
 .rich-list {
@@ -6509,7 +6508,12 @@ windowcontrols > button:not(.suggested-action):not(.destructive-action).close:ac
   color: #0F0F0F;
 }
 
-gridview > child:selected, row:selected, calendar:selected {
+gridview > child:selected,
+row:selected {
+  background-color: alpha(currentColor, 0.06);
+}
+
+calendar:selected {
   background-color: #2E2E2E;
   color: #E0E0E0;
 }
@@ -6519,15 +6523,24 @@ calendar > grid > label.today {
   background-color: rgba(224, 224, 224, 0.2);
 }
 
-dialog-host > dialog.view sheet:selected,
-.view:selected,
-iconview:selected,
-flowbox > flowboxchild:selected {
+dialog-host > dialog.view sheet:selected {
   color: #E0E0E0;
   background-color: #2E2E2E;
 }
 
-text > selection, label > selection, calendar > grid > label.today:selected, stacksidebar row:selected, .navigation-sidebar > row:selected, placessidebar .navigation-sidebar > row:selected {
+.view:selected,
+iconview:selected,
+flowbox > flowboxchild:selected {
+  color: #E0E0E0;
+  background-color: rgba(224, 224, 224, 0.2);
+}
+
+text > selection, label > selection {
+  color: #FFFFFF;
+  background-color: #666666;
+}
+
+calendar > grid > label.today:selected, stacksidebar row:selected, .navigation-sidebar > row:selected, placessidebar .navigation-sidebar > row:selected {
   color: #E0E0E0;
   background-color: #2E2E2E;
 }
@@ -6919,12 +6932,12 @@ popover.entry-completion > contents {
 }
 
 .nautilus-list-view listview.view > row.activatable:selected {
-  background-color: #2E2E2E;
-  color: #E0E0E0;
+  background-color: #E0E0E0;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 .nautilus-list-view listview.view > row.activatable:selected expander, .nautilus-list-view listview.view > row.activatable:selected .dim-label, .nautilus-list-view listview.view > row.activatable:selected label.subtitle {
-  color: #E0E0E0;
+  color: rgba(0, 0, 0, 0.87);
 }
 
 .nautilus-list-view listview.view > row.activatable > cell {
@@ -8634,10 +8647,10 @@ text widgets and the like base background color */
 @define-color theme_base_color #0F0F0F;
 /*
 base background color of selections */
-@define-color theme_selected_bg_color #2E2E2E;
+@define-color theme_selected_bg_color #666666;
 /*
 text/foreground color of selections */
-@define-color theme_selected_fg_color #E0E0E0;
+@define-color theme_selected_fg_color #FFFFFF;
 /*
 base background color of insensitive widgets */
 @define-color insensitive_bg_color #0F0F0F;
@@ -8661,10 +8674,10 @@ text widgets and the like base background color on backdrop windows */
 @define-color theme_unfocused_base_color #0F0F0F;
 /*
 base background color of selections on backdrop windows */
-@define-color theme_unfocused_selected_bg_color #2E2E2E;
+@define-color theme_unfocused_selected_bg_color #666666;
 /*
 text/foreground color of selections on backdrop windows */
-@define-color theme_unfocused_selected_fg_color #E0E0E0;
+@define-color theme_unfocused_selected_fg_color #FFFFFF;
 /*
 insensitive color on backdrop windows */
 @define-color unfocused_insensitive_color rgba(255, 255, 255, 0.5);
@@ -8788,3 +8801,11 @@ FIXME this is really an API */
 @define-color thumbnail_fg_color white;
 @define-color shade_color rgba(0, 0, 0, 0.36);
 @define-color scrollbar_outline_color rgba(0, 0, 0, 0.5);
+
+/* Selected navigation rows have dark backgrounds, including on light sidebars. */
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row:selected .dim-label,
+.sidebar-pane toolbarview > scrolledwindow .navigation-sidebar > row:selected label.subtitle,
+.sidebar-pane toolbarview > placessidebar > scrolledwindow .navigation-sidebar > row:selected .dim-label,
+.sidebar-pane toolbarview > stacksidebar.sidebar > scrolledwindow .navigation-sidebar > row:selected .dim-label {
+  color: #CCCCCC;
+}

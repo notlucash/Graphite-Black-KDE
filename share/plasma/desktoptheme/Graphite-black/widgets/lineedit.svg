@@ -152,18 +152,18 @@
      style="opacity:0.98999999;fill:#4e9a06;fill-opacity:1;fill-rule:nonzero;stroke:none" />
   <path
      d="m 51.00003,-5.999886 v 24 h 48.00002 v -24 z"
-     class="ColorScheme-Text"
+     class="ColorScheme-ButtonBackground"
      id="base-center"
      fill="currentColor"
-     style="opacity:0.1" />
+     style="opacity:1" />
   <g
      id="base-topleft">
     <path
        d="M 50.00001,-12.99997 C 46.676007,-12.99997 44,-10.323963 44,-6.99996 h 6.00001 z"
-       class="ColorScheme-Text"
+       class="ColorScheme-ButtonBackground"
        fill="currentColor"
        id="path958"
-       style="opacity:0.1;stroke-width:1.19999" />
+       style="opacity:1;stroke-width:1.19999" />
     <path
        inkscape:connector-curvature="0"
       style="color:currentColor;fill:none;stroke-width:1.5"
@@ -183,10 +183,10 @@
        style="fill:none" />
     <path
        d="m 51.000018,-13 v 6.0000717 H 99.000016 V -13 Z"
-       class="ColorScheme-Text"
+       class="ColorScheme-ButtonBackground"
        fill="currentColor"
        id="path977"
-       style="opacity:0.1;stroke-width:1.09544" />
+       style="opacity:1;stroke-width:1.09544" />
   </g>
   <rect
      style="fill:#9a06ff;stroke-width:0.31622776"

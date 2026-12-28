@@ -16,7 +16,7 @@ gtk-color-scheme = "text_color:#FFFFFF\nbase_color:#0F0F0F"
 # Foreground/background
 gtk-color-scheme = "fg_color:#FFFFFF\nbg_color:#0F0F0F"
 # Selected foreground/background
-gtk-color-scheme = "selected_fg_color:#E0E0E0\nselected_bg_color:#2E2E2E"
+gtk-color-scheme = "selected_fg_color:#FFFFFF\nselected_bg_color:#666666"
 # Titlebar foreground/background
 gtk-color-scheme = "titlebar_fg_color:#FFFFFF\ntitlebar_bg_color:#0F0F0F"
 # Menus
