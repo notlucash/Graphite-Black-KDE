@@ -3,9 +3,8 @@ from pathlib import Path
 import argparse, os, re, shutil, tempfile, hashlib, stat, time
 root=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--activate',action='store_true',help='Select GTK 2, 3 and 4. Full installs also select Kvantum and Konsole.')
 parser.add_argument('--dry-run',action='store_true',help='Show the plan without writing')
-parser.add_argument('--gtk-only',action='store_true',help='Install only dark GTK 2, 3 and 4. Combine with --activate to select them.')
+parser.add_argument('--gtk-only',action='store_true',help='Install only dark GTK 2, 3 and 4.')
 args=parser.parse_args()
 if os.geteuid()==0: raise SystemExit('Run as your normal desktop user without sudo.')
 home=Path.home()
@@ -54,46 +53,6 @@ gtk2='themes/Graphite-Blackness/gtk-2.0'
 if (home/legacy).resolve()!=(data/gtk2).resolve():
  check(not (home/'.themes/Graphite-Blackness').is_symlink(),'Check your linked legacy theme directory before installing')
  schedule('home',legacy,snapshot(root/'share'/gtk2))
-def select_gtk2():
- path=home/'.gtkrc-2.0'
- if path.is_symlink() or (path.exists() and not path.is_file()):
-  print('Skipped linked or unusual ~/.gtkrc-2.0. Select Graphite-Blackness in GTK settings.')
-  return
- text=path.read_text() if path.exists() else ''
- # Leave other GTK application and style rules alone.
- target='gtk-theme-name="Graphite-Blackness"'
- pattern=r'(?m)^[ \t]*gtk-theme-name[ \t]*=[ \t]*"[^"\n]*"[ \t]*(?=#|$)'
- if re.search(pattern,text):
-  text=re.sub(pattern,target+' ',text)
- else:
-  if text and not text.endswith('\n'):text+='\n'
-  text+=target+' \n'
- schedule('home','.gtkrc-2.0',{'':text.encode()})
-def edit(rel,section,settings):
- path=conf/rel
- check(not path.is_symlink() and (not path.exists() or path.is_file()),'Check linked or unusual settings file: '+str(path))
- lines=path.read_text().splitlines() if path.exists() else []
- title='['+section+']'
- idx=[i for i,x in enumerate(lines) if x.strip()==title]
- check(len(idx)<=1,'Duplicate group in '+rel)
- if not idx:lines.extend(([''] if lines else [])+[title])
- start=idx[0]+1 if idx else len(lines)
- end=next((i for i in range(start,len(lines)) if lines[i].lstrip().startswith('[')),len(lines))
- for k,v in settings.items():
-  hits=[i for i in range(start,end) if lines[i].partition('=')[0].strip()==k]
-  check(len(hits)<=1,'Duplicate key in '+rel)
-  if hits:lines[hits[0]]=k+'='+v
-  else:
-   lines.insert(end,k+'='+v)
-   end+=1
- schedule('config',rel,{'':('\n'.join(lines)+'\n').encode()})
-if args.activate and not args.gtk_only:
- edit('Kvantum/kvantum.kvconfig','General',{'theme':'GraphiteBlack'})
- edit('konsolerc','Desktop Entry',{'DefaultProfile':'GraphiteBlack.profile'})
-if args.activate:
- select_gtk2()
- for ver in ['3','4']:
-  edit('gtk-'+ver+'.0/settings.ini','Settings',{'gtk-theme-name':'Graphite-Blackness','gtk-application-prefer-dark-theme':'true'})
 for dest,rel,content in jobs: print('Back up and replace' if present(dest) else 'Add',dest)
 if not jobs:print('All requested files already match.')
 if args.dry_run or not jobs:raise SystemExit()
