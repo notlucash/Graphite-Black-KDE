@@ -5,7 +5,7 @@ widgetStyle=kvantum-dark
 ColorScheme=GraphiteBlack
 
 [kdeglobals][Icons]
-Theme=Tela-circle-dark
+Theme=Papirus-Dark
 
 [plasmarc][Theme]
 name=Graphite-black
@@ -15,4 +15,4 @@ library=org.kde.kwin.aurorae
 theme=__aurorae__svg__Graphite-black-round
 
 [kcminputrc][Mouse]
-cursorTheme=Graphite-dark-cursors
+cursorTheme=Bibata-Modern-Classic

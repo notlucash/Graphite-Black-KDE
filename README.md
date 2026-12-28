@@ -1,3 +1,7 @@
+# DEPENDENCIES TO INSTALL FIRST
+Bibata Modern Classic Cursor
+Papirus-Dark icons
+
 # Graphite Blackness for KDE Plasma 6
 
 This is a portable copy of Vince Liuice’s Graphite theme with the Blackness palette and personal appearance settings. The original KDE display name is **Graphite Black**. Keep this extracted folder or its archive outside your installed themes.
