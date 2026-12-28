@@ -23,7 +23,7 @@ Extract the archive and open a terminal in this folder. Run as your regular desk
 - Preview all changes with `bash install.sh --dry-run`.
 - Use `bash install.sh` to install just the assets and leave preference files alone. Existing active themes with these same IDs will then use the installed files.
 
-Reopen System Settings → Colors & Themes → Global Theme and select **Graphite Black**. Apply appearance settings only. Keep your desktop layout. The default decoration is rounded. The regular version is also available. The original Global Theme references Tela-circle-dark icons and Graphite-dark-cursors, which were not included in the export. Deselect icons and cursors in the component chooser to keep your own. If Kvantum is missing, install it before selecting the application style.
+Reopen System Settings → Colors & Themes → Global Theme and select **Graphite Black**. Apply appearance settings only. Keep your desktop layout. The default decoration is rounded. The regular version is also available. The Global Theme uses Papirus-Dark icons and Bibata-Modern-Classic cursors, which must be installed separately. If Kvantum is missing, install it before selecting the application style.
 
 Restart affected applications. If KDE overrides the GTK theme, select Graphite-Blackness in the GTK application style settings. GTK 4 applications using libadwaita or a sandbox may ignore theme preferences. The installer leaves custom GTK user CSS, system files, panel layouts, widgets and KWin rules alone. For visible blur, enable a compatible blur effect on the destination desktop.
 
