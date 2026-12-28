@@ -53,8 +53,10 @@ gtk2='themes/Graphite-Blackness/gtk-2.0'
 if (home/legacy).resolve()!=(data/gtk2).resolve():
  check(not (home/'.themes/Graphite-Blackness').is_symlink(),'Check your linked legacy theme directory before installing')
  schedule('home',legacy,snapshot(root/'share'/gtk2))
-for dest,rel,content in jobs: print('Back up and replace' if present(dest) else 'Add',dest)
 if not jobs:print('All requested files already match.')
+if args.dry_run:
+ for dest,rel,content in jobs:
+  print('Would back up and replace' if present(dest) else 'Would add',dest)
 if args.dry_run or not jobs:raise SystemExit()
 backup=None
 done=[]
@@ -69,18 +71,19 @@ try:
     target.write_bytes(raw)
     if not filename and dest.is_file():target.chmod(stat.S_IMODE(dest.stat().st_mode)&0o777)
     elif rel.parts[0]=='config':target.chmod(0o600)
-  saved=None
-  if present(dest):
-   if backup is None:
-    state.mkdir(parents=True,exist_ok=True)
-    backup=Path(tempfile.mkdtemp(prefix=time.strftime('%Y%m%d-%H%M%S-'),dir=state))
-    print('Backup folder',backup)
-   saved=backup/rel
-   saved.parent.mkdir(parents=True,exist_ok=True)
-   shutil.move(str(dest),str(saved))
+   saved=None
+   if present(dest):
+    if backup is None:
+     state.mkdir(parents=True,exist_ok=True)
+     backup=Path(tempfile.mkdtemp(prefix=time.strftime('%Y%m%d-%H%M%S-'),dir=state))
+     print('Backup folder',backup)
+    saved=backup/rel
+    saved.parent.mkdir(parents=True,exist_ok=True)
+    shutil.move(str(dest),str(saved))
    done.append((dest,saved))
    stage.rename(dest)
    check(snapshot(dest)==content,'Verification failed: '+str(dest))
+   print('Replaced and verified' if saved else 'Added and verified',dest)
 except BaseException:
  for dest,saved in reversed(done):
   if dest.is_dir():shutil.rmtree(dest)
