@@ -1,6 +1,6 @@
 # DEPENDENCIES TO INSTALL FIRST
-Bibata Modern Classic Cursor
-Papirus-Dark icons
+- Bibata Modern Classic Cursor
+- Papirus-Dark icons
 
 # Graphite Blackness for KDE Plasma 6
 
