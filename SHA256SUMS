@@ -151,10 +151,6 @@ bae415e062b142afd3ac4bddad19f500ff4ce7294d020dd21e60601d1600003d  share/plasma/d
 b26e9cbac3a906eb4736cc776d648ce7b5f7b051468c44602b5bdf2ca377dfc7  share/plasma/desktoptheme/Graphite-black/widgets/viewitem.svgz
 d5a88fa5f4e3e5181a785e6ad607665acf919206433dfedb7a0592af5c3c6ff6  share/plasma/look-and-feel/local.graphite.black/contents/previews/preview.png
 55d9dcb51c9bf52bae70befaf32de51cb0d98f355043b3c353092c76648186bd  share/plasma/look-and-feel/local.graphite.black/contents/previews/splash.png
-27e37f0e8e516c202081046c1fada2d67948172f0fe59fa84fa8fe3f06645077  share/plasma/look-and-feel/local.graphite.black/contents/splash/Splash.qml
-7720a8bd21839f5fc98e939a76a0efe758a4d912a4e39bb40d3a55ea7329fce9  share/plasma/look-and-feel/local.graphite.black/contents/splash/images/background.png
-47b656b7d6ee8f0df44c587d69e999f7bd6ca4cbfe6d2c215d95da70a4524bd3  share/plasma/look-and-feel/local.graphite.black/contents/splash/images/kde.svg
-f9c5df348023197c32b0e8032ef824849a024c38f31c69c684e41d778e8f4cea  share/plasma/look-and-feel/local.graphite.black/contents/splash/images/rectangle.svg
 ade79904b38402af48301be9f5d5cd46099cb99f986482fdd9608a4660e68cc0  share/plasma/look-and-feel/local.graphite.black/metadata.desktop
 c738c4786199a3f3741640b26453646dd0ad2e05da6c34b210ab3ca753c20ea3  share/plasma/look-and-feel/local.graphite.black/metadata.json
 713f60ef93d00b0d1fac2e4191425366e1286e4d4a7f7360be1b62822c1c92b1  share/themes/Graphite-Blackness/gtk-2.0/apps.rc
