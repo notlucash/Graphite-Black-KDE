@@ -56,9 +56,7 @@ if (home/legacy).resolve()!=(data/gtk2).resolve():
 for dest,rel,content in jobs: print('Back up and replace' if present(dest) else 'Add',dest)
 if not jobs:print('All requested files already match.')
 if args.dry_run or not jobs:raise SystemExit()
-state.mkdir(parents=True,exist_ok=True)
-backup=Path(tempfile.mkdtemp(prefix=time.strftime('%Y%m%d-%H%M%S-'),dir=state))
-print('Backup folder',backup)
+backup=None
 done=[]
 try:
  for dest,rel,content in jobs:
@@ -71,11 +69,15 @@ try:
     target.write_bytes(raw)
     if not filename and dest.is_file():target.chmod(stat.S_IMODE(dest.stat().st_mode)&0o777)
     elif rel.parts[0]=='config':target.chmod(0o600)
-   saved=None
-   if present(dest):
-    saved=backup/rel
-    saved.parent.mkdir(parents=True,exist_ok=True)
-    shutil.move(str(dest),str(saved))
+  saved=None
+  if present(dest):
+   if backup is None:
+    state.mkdir(parents=True,exist_ok=True)
+    backup=Path(tempfile.mkdtemp(prefix=time.strftime('%Y%m%d-%H%M%S-'),dir=state))
+    print('Backup folder',backup)
+   saved=backup/rel
+   saved.parent.mkdir(parents=True,exist_ok=True)
+   shutil.move(str(dest),str(saved))
    done.append((dest,saved))
    stage.rename(dest)
    check(snapshot(dest)==content,'Verification failed: '+str(dest))
